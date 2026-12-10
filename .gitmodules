@@ -1,0 +1,3 @@
+[submodule "commander-autocomplete"]
+	path = commander-autocomplete
+	url = https://github.com/Naerth/commander-autocomplete
