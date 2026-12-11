@@ -1,3 +1,6 @@
 [submodule "commander-autocomplete"]
 	path = commander-autocomplete
 	url = https://github.com/Naerth/commander-autocomplete
+[submodule "bun-baker"]
+	path = bun-baker
+	url = git@github.com:Naerth/bun-baker.git
